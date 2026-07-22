@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="442b092c-d1e8-4d2a-9a89-5195ecb3fbdb" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/../P01_CountDuplicateCharacters/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../P01_CountDuplicateCharacters/src/modern/challenge/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../P01_CountDuplicateCharacters/src/modern/challenge/Strings.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../P02_FirstNonRepeatedCharacter/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../P02_FirstNonRepeatedCharacter/src/modern/challenge/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../P02_FirstNonRepeatedCharacter/src/modern/challenge/Strings.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../P03_ReverseWords/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../P03_ReverseWords/src/modern/challenge/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../P03_ReverseWords/src/modern/challenge/Strings.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../P04_ContainsOnlyDigits/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../P04_ContainsOnlyDigits/src/modern/challenge/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../P04_ContainsOnlyDigits/src/modern/challenge/Strings.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../P05_CountVowelsAndConsonants/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../P05_CountVowelsAndConsonants/src/modern/challenge/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../P05_CountVowelsAndConsonants/src/modern/challenge/Pair.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../P05_CountVowelsAndConsonants/src/modern/challenge/Strings.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../P06_CountOccurrencesOfCharacter/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../P06_CountOccurrencesOfCharacter/src/modern/challenge/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../P06_CountOccurrencesOfCharacter/src/modern/challenge/Strings.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../P07_ConvertStringToIntLongFloatDouble/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../P07_ConvertStringToIntLongFloatDouble/src/modern/challenge/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../P08_RemoveWhitespacesFromString/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../P08_RemoveWhitespacesFromString/src/modern/challenge/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../P08_RemoveWhitespacesFromString/src/modern/challenge/Strings.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../P09_JoinMultipleStrings/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../P09_JoinMultipleStrings/src/modern/challenge/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../P09_JoinMultipleStrings/src/modern/challenge/Strings.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../P10_GeneratePermutations/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../P10_GeneratePermutations/src/modern/challenge/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../P10_GeneratePermutations/src/modern/challenge/Strings.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../P11_CheckPalindrome/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../P11_CheckPalindrome/src/modern/challenge/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../P11_CheckPalindrome/src/modern/challenge/Strings.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../P12_RemoveDuplicateCharacters/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../P12_RemoveDuplicateCharacters/src/modern/challenge/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../P12_RemoveDuplicateCharacters/src/modern/challenge/Strings.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../P13_RemoveGivenCharacter/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../P13_RemoveGivenCharacter/src/modern/challenge/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../P13_RemoveGivenCharacter/src/modern/challenge/Strings.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../P14_FindCharacterWithMostAppearances/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../P14_FindCharacterWithMostAppearances/src/modern/challenge/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../P14_FindCharacterWithMostAppearances/src/modern/challenge/Pair.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../P14_FindCharacterWithMostAppearances/src/modern/challenge/Strings.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../P15_SortArrayOfStringsByLength/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../P15_SortArrayOfStringsByLength/src/modern/challenge/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../P15_SortArrayOfStringsByLength/src/modern/challenge/Strings.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../P16_CheckStringContainsSubstring/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../P16_CheckStringContainsSubstring/src/modern/challenge/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../P16_CheckStringContainsSubstring/src/modern/challenge/Strings.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../P17_CountStringIString/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../P17_CountStringIString/src/modern/challenge/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../P17_CountStringIString/src/modern/challenge/Strings.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../P18_CheckTwoStringsAnagrams/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../P18_CheckTwoStringsAnagrams/src/modern/challenge/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../P18_CheckTwoStringsAnagrams/src/modern/challenge/Strings.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../P19_DeclareMultilineStrings/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../P19_DeclareMultilineStrings/src/modern/challenge/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../P20_ConcatenateSameStringNTimes/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../P20_ConcatenateSameStringNTimes/src/modern/challenge/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../P20_ConcatenateSameStringNTimes/src/modern/challenge/Strings.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../P21_RemoveLeadingTrailingSpaces/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../P21_RemoveLeadingTrailingSpaces/src/modern/challenge/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../P22_FindLongestCommonPrefix/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../P22_FindLongestCommonPrefix/src/modern/challenge/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../P22_FindLongestCommonPrefix/src/modern/challenge/Strings.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../P23_StringIndentation/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../P23_StringIndentation/src/modern/challenge/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/modern/challenge/Main.java" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../../.." />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 0
+}]]></component>
+  <component name="ProjectId" id="34mZqV9seS3FBDN1Qj5DtDOhwxT" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Main.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration name="Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="modern.challenge.Main" />
+      <module name="P24_TransformStrings" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="modern.challenge.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.Main" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-bf35d07a577b-intellij.indexing.shared.core-IU-252.26830.84" />
+        <option value="bundled-js-predefined-d6986cc7102b-3aa1da707db6-JavaScript-IU-252.26830.84" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="442b092c-d1e8-4d2a-9a89-5195ecb3fbdb" name="Changes" comment="" />
+      <created>1761820898648</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1761820898648</updated>
+      <workItem from="1761820899685" duration="2864000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <default-breakpoints>
+        <breakpoint type="python-exception">
+          <properties notifyOnTerminate="true" exception="BaseException">
+            <option name="notifyOnTerminate" value="true" />
+          </properties>
+        </breakpoint>
+      </default-breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
